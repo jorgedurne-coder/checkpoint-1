@@ -1,0 +1,80 @@
+.gridOne {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.gridTwo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+}
+
+.gridTwo .rojo {
+    background-color: red;
+}
+
+.gridTwo .azul {
+    background-color: blue;
+}
+
+.gridTwo .amarillo {
+    background-color: yellow;
+}
+
+.gridThree {
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    width: 500px;
+    height: 300px;
+}
+
+.gridThree .g3texto {
+    background-color: rgb(221, 221, 221);
+}
+
+.gridThree .g3imagen {
+    background-color: blueviolet;
+}
+
+.gridThree .g3imagen img {
+    object-fit: cover;
+}
+
+.gridFour {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    width: 500px;
+    background-color: green;
+}
+
+.gridFour #g4textosInferiores {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.gridFive {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    width: 500px;
+    background-color: yellowgreen;
+}
+
+.gridFive .g5imagenes {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+.gridFive .g5imagenes img {
+    object-fit: cover;
+}
+
+.gridSix {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    background-color: lightgray;
+    width: 500px;
+}
+
+.gridSix p {
+    font-family: "Playwrite CU Guides", cursive;
+    text-align: center;
+}

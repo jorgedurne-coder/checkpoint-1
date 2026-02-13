@@ -1,0 +1,48 @@
+¿Cuáles son algunas de las cosas que hacen que SCSS sea diferente de CSS? (coloca ejemplos)
+-El CSS lo entiende cualquier navegador. El SCSS debe ser compilado previamente a CSS para que lo entienda el navegador.
+-El SCSS es mucho más potente que el CSS. Permite introducir variables y mixins, que permiten automatizar tareas y reducir líneas de código. 
+
+¿Qué es una variable SCSS? (porque crees que debes utilizarla pon un ejemplo de una variable, escribe una variable y como se pondría para utilizarla)
+Una variable SCSS almacena valores que luego podemos reutilizar. Si, por ejemplo, tenemos una variable llamada "color" que determina el color utilizado por diferentes elementos dentro de la página web, si cambiamos el valor de la variable de "rojo" a "verde", se cambiará en todos los lugares donde esté la variable. No hará falta hacerlo manualmente en cada línea de código. Esto hace que podamos actualizar estilos mucho más rápidamente.
+
+Por ejemplo, la variable se declararía así: 
+
+$color1: #FF0000;
+
+y se utilizaría de esta manera:
+
+.cont-ppal {
+	background-color: $color1;
+}
+
+.txt-sec {
+	color: $color1;
+}
+
+(podemos cambiar el color definido en la variable en las clases "cont-ppal" y "txt-sec" a la vez, solo cambiando el valor de la variable)
+
+¿Qué es un SCSS Mixin? (porque crees que debes utilizarla pon un ejemplo de un mixin, escribiendo cómo se crea y como se pondría para utilizarla)
+Un mixin es un bloque de código que podemos utilizar en repetidas ocasiones a lo largo de un proyecto, y también nos permite ahorrar código. 
+
+Por ejemplo, declaramos el mixin:
+@mixin ejemplo1 {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+}
+
+y luego lo utilizamos:
+
+.cont-ppal {
+	@include ejemplo1; 
+	padding:10 px;
+	background-color: #FF0000;
+}
+
+(la clase "cont-ppal" tendrá asignado el mixin "ejemplo1", que hará que se comporte como un contenedor grid con 2 columnas de igual anchura, además de tener otras características (un padding de 10px y un color de fondo rojo)
+
+¿Qué significa Unidad fraccionaria (fr) con CSS Grid?
+1fr indica una parte del espacio disponible. 2fr, 2 partes del espacio disponible. Es decir, para
+
+grid-template-columns: 1fr 2fr;
+
+nos indica que en el grid, la segunda columna ocupará el doble que la primera. 
